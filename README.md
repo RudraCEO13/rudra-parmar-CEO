@@ -90,10 +90,13 @@
 
 ---
 
-## 📜 Verified Accreditation
+## 📜 Verified Accreditation & Internal Certification
 
-* **Prompt Engineering for Everyone** — *Cognitive Class (IBM Developer Skills Network)*  
-  Verified Credential Issued: May 14, 2026
+* **Professional Artificial Intelligence Fundamentals & Applications** — *RudraX Technologies Studio*  
+  **Certificate ID:** `RTS0859355298927787` | **Score:** 72% (Status: Verified)  
+  **Issue Date:** August 16, 2026  
+  🌐 **Live Node Verification Portal:** [verify-rudrax-studio.freedev.app](https://verify-rudrax-studio.freedev.app/?id=RTS0859355298927787)
+
 
 ---
 
